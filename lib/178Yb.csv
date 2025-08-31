@@ -1,0 +1,5 @@
+energy,unc_en,intensity_%,unc_i,type,start level H-l [sec],start level energy  [keV],  end level energy  [keV],  end level H-l  [sec], multipolarity, mixing ratio, unc, conversion coeff. ,unc, parent Z, N, symbol, parent energy shift,parent energy  [keV] , unc, jp,  half_life, half-life operator,unc,unit, half_life [s], unc, decay, decay %, unc,Q , unc, Z,N, symbol ,ENSDF_publication_cut-off,ENSDF_authors,Extraction_date
+42.4,,,,,G,1704,42.4,0.0,(M1),,,7.48,,70,108,Yb,,0,,0+,74,,3,m,4440,180,B-,100,,661,7,71,107,Lu,31-May-2008,E. Achterberg and  O.A. Capurro and  G.V. Marti,2025-08-27
+348.4,,,,,G,,390.8,42.4,(M1),,,0.1146,,70,108,Yb,,0,,0+,74,,3,m,4440,180,B-,100,,661,7,71,107,Lu,31-May-2008,E. Achterberg and  O.A. Capurro and  G.V. Marti,2025-08-27
+390.8,,,,,G,1704,390.8,0.0,(M1),,,0.0845,,70,108,Yb,,0,,0+,74,,3,m,4440,180,B-,100,,661,7,71,107,Lu,31-May-2008,E. Achterberg and  O.A. Capurro and  G.V. Marti,2025-08-27
+
